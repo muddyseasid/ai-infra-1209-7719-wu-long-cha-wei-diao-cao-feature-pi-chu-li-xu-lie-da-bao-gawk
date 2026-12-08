@@ -17,9 +17,10 @@
   - `trough_batch_pack/`：单槽与混批严格一致的特征帧打包器
   - `oolong_feat_audit/`：特征帧审计账本、失效标记与不可写路径降级保护
   - `tea_drift_eval/`：特征漂移 PSI 评测、空集防除零与未来标签隔离验证
+  - `wither_recovery_journal/`：夜间掉电断点续跑、分段 Welford 归约、原子高频存档与可复查对齐单
   - `pipeline.py`、`cli.py`、`server.py`：管线编排、命令行工具与 HTTP JSON 接口
 - `sample_data/`：常规多槽混合契约样本、探头断流与未来穿越诱饵样本、v3 契约升版样本
-- `docs/`：`DESIGN.md` 与 `SPEC.md`
+- `docs/`：`DESIGN.md`、`SPEC.md`、`RECOVERY.md` 与断点续跑对齐单 `RECOVERY_ALIGNMENT_SHEET.md`
 - `tests/`：各子包独立单元测试与端到端集成测试
 
 ## 快速运行
@@ -28,6 +29,9 @@
 PYTHONPATH=src python3 -m unittest discover -s tests -p "test_*.py" -v
 PYTHONPATH=src python3 -m tea_wither_feats.cli demo
 PYTHONPATH=src python3 -m tea_wither_feats.cli degraded
+PYTHONPATH=src python3 -m tea_wither_feats.cli fault-replay probe_outage_and_leak.json --interval 2 --crash-at 2
+PYTHONPATH=src python3 -m tea_wither_feats.cli bench probe_outage_and_leak.json --intervals 1 8 32 128
+PYTHONPATH=src python3 scripts/generate_recovery_sheet.py --events 400 --crash-at 200
 PYTHONPATH=src python3 -m tea_wither_feats.server --host 0.0.0.0 --port 8000
 ```
 

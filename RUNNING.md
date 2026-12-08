@@ -14,4 +14,15 @@ PYTHONPATH=src python3 -m unittest discover -s tests -p "test_*.py" -v
 PYTHONPATH=src python3 -m pytest -q
 ```
 
-请优先使用仓库自带的 CLI 子命令（如 `demo`/`run`、`bench`、`fuzz`/`fault-replay`）进行终端探测、压测与对抗验证；启动服务时直接沿用 README 里的本地命令，去掉 `docker compose exec -T app`。
+请优先使用仓库自带的 CLI 子命令（如 `demo`/`degraded`、`fault-replay`、`bench`、`eval`）进行终端探测、压测与对抗验证；启动服务时直接沿用 README 里的本地命令，去掉 `docker compose exec -T app`。
+
+断点续跑与存档节奏相关命令：
+
+```sh
+# 注入夜间掉电并输出可复查对齐单（退出码 0=对齐，2=偏离或越预算）
+PYTHONPATH=src python3 -m tea_wither_feats.cli fault-replay probe_outage_and_leak.json --interval 2 --crash-at 2
+# 多档存档间隔的恢复跨度 / 落盘开销 / 资源占用权衡
+PYTHONPATH=src python3 -m tea_wither_feats.cli bench probe_outage_and_leak.json --intervals 1 8 32 128
+# 生成 Markdown + JSON 完整对齐单到 docs/
+PYTHONPATH=src python3 scripts/generate_recovery_sheet.py --events 400 --crash-at 200
+```
