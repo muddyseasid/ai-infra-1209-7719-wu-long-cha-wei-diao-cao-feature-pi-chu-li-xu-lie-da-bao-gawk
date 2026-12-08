@@ -1,0 +1,16 @@
+services:
+  tea-wither-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "20219:8000"
+    environment:
+      WITHER_DB_PATH: /tmp/tea_wither.sqlite
+      WITHER_POLICY_PATH: /app/configs/wither_policy.json
+      WITHER_SEED_PATH: /app/configs/wither_seed.json
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=2)"]
+      interval: 15s
+      timeout: 5s
+      retries: 3

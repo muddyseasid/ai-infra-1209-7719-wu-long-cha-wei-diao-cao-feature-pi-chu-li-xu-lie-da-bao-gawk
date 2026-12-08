@@ -1,0 +1,21 @@
+{
+  "contract_id": "oolong_wither_contract",
+  "revision": 1,
+  "schema_generation": "v2",
+  "moisture_loss_bins": [0.0, 0.06, 0.12, 0.18, 0.28],
+  "temp_bounds_c": [14.0, 38.0],
+  "humidity_bounds_pct": [45.0, 95.0],
+  "airflow_bounds_mps": [0.1, 3.5],
+  "probe_ood_z_limit": 3.5,
+  "probe_confidence_temp": 1.25,
+  "welford_eps": 1e-8,
+  "feature_dag": {
+    "trough_temp_c": [],
+    "rel_humidity_pct": [],
+    "dewpoint_spread_c": ["trough_temp_c", "rel_humidity_pct"],
+    "moisture_loss_rate": ["dewpoint_spread_c", "airflow_mps"],
+    "airflow_mps": [],
+    "leaf_bed_cm": [],
+    "wither_drive_index": ["moisture_loss_rate", "leaf_bed_cm"]
+  }
+}

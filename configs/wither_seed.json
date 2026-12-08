@@ -1,0 +1,28 @@
+{
+  "cultivar_baselines": {
+    "tieguanyin": {
+      "trough_temp_c": {"n": 24, "mean": 23.8, "m2": 36.4},
+      "rel_humidity_pct": {"n": 24, "mean": 72.5, "m2": 210.0},
+      "airflow_mps": {"n": 24, "mean": 1.15, "m2": 2.4},
+      "leaf_bed_cm": {"n": 24, "mean": 6.5, "m2": 18.0},
+      "moisture_loss_rate": {"n": 24, "mean": 0.115, "m2": 0.048},
+      "dewpoint_spread_c": {"n": 24, "mean": 5.3, "m2": 16.5}
+    },
+    "dahongpao": {
+      "trough_temp_c": {"n": 24, "mean": 25.0, "m2": 42.0},
+      "rel_humidity_pct": {"n": 24, "mean": 70.0, "m2": 190.0},
+      "airflow_mps": {"n": 24, "mean": 1.30, "m2": 2.8},
+      "leaf_bed_cm": {"n": 24, "mean": 7.2, "m2": 21.0},
+      "moisture_loss_rate": {"n": 24, "mean": 0.130, "m2": 0.056},
+      "dewpoint_spread_c": {"n": 24, "mean": 6.1, "m2": 19.2}
+    },
+    "shuixian": {
+      "trough_temp_c": {"n": 24, "mean": 24.4, "m2": 38.5},
+      "rel_humidity_pct": {"n": 24, "mean": 71.2, "m2": 198.0},
+      "airflow_mps": {"n": 24, "mean": 1.22, "m2": 2.6},
+      "leaf_bed_cm": {"n": 24, "mean": 6.8, "m2": 19.5},
+      "moisture_loss_rate": {"n": 24, "mean": 0.122, "m2": 0.052},
+      "dewpoint_spread_c": {"n": 24, "mean": 5.7, "m2": 17.8}
+    }
+  }
+}

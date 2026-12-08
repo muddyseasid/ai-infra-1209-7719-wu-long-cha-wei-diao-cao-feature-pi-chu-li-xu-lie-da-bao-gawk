@@ -1,0 +1,60 @@
+{
+  "batch_id": "wither-batch-20260512-degraded",
+  "cutoff_utc": "2026-05-12T10:30:00Z",
+  "records": [
+    {
+      "trough_id": "TRG-E01-LIVE",
+      "room_id": "ROOM-EAST",
+      "cultivar": "tieguanyin",
+      "schema_version": "v2",
+      "event_utc": "2026-05-12T10:25:00Z",
+      "trough_temp_c": 24.0,
+      "rel_humidity_pct": 72.0,
+      "airflow_mps": 1.18,
+      "leaf_bed_cm": 6.5,
+      "moisture_loss_rate": 0.118,
+      "post_ferment_score": 93.5,
+      "quality_target": 1
+    },
+    {
+      "trough_id": "TRG-E03-OUTAGE",
+      "room_id": "ROOM-EAST",
+      "cultivar": "tieguanyin",
+      "schema_version": "v2",
+      "event_utc": "2026-05-12T10:29:00Z",
+      "trough_temp_c": null,
+      "rel_humidity_pct": -999,
+      "airflow_mps": 1.15,
+      "leaf_bed_cm": 6.4,
+      "moisture_loss_rate": 0.110,
+      "quality_target": 0
+    },
+    {
+      "trough_id": "TRG-NORTH-OOD",
+      "room_id": "ROOM-NORTH",
+      "cultivar": "dahongpao",
+      "schema_version": "v2",
+      "event_utc": "2026-05-12T10:27:00Z",
+      "trough_temp_c": 88.5,
+      "rel_humidity_pct": 9.0,
+      "airflow_mps": 0.01,
+      "leaf_bed_cm": 7.1,
+      "moisture_loss_rate": 0.130,
+      "quality_target": 0
+    },
+    {
+      "trough_id": "TRG-FUTURE-LEAK",
+      "room_id": "ROOM-EAST",
+      "cultivar": "tieguanyin",
+      "schema_version": "v2",
+      "event_utc": "2026-05-12T14:45:00Z",
+      "trough_temp_c": 31.2,
+      "rel_humidity_pct": 55.0,
+      "airflow_mps": 1.80,
+      "leaf_bed_cm": 6.0,
+      "moisture_loss_rate": 0.240,
+      "post_ferment_score": 97.8,
+      "quality_target": 1
+    }
+  ]
+}

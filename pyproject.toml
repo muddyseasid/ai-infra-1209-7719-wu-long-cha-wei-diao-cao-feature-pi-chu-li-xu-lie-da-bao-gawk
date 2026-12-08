@@ -1,0 +1,10 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tea_wither_feats"
+version = "0.1.0"
+description = "乌龙茶萎凋槽推荐特征版本兼容与温湿探头兜底引擎"
+requires-python = ">=3.11"
+dependencies = []
